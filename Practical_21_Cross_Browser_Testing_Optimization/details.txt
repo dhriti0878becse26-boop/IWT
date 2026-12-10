@@ -1,0 +1,46 @@
+PRACTICAL 21: A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+
+Name: Dhriti Jain
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To test a responsive college event webpage on different browsers and screen sizes and optimize it for better loading performance.
+
+Description:
+A college event webpage was tested on different browsers and screen sizes using Developer Tools device mode. Compatibility issues were fixed, and the page was optimized by keeping CSS simple and resources light so that it loads quickly.
+
+Features Included:
+1. Viewport meta tag for mobile devices.
+2. Event cards for Cultural Fest, Sports Day and Technical Fest.
+3. Media query at 600px for small screens.
+4. Simple, lightweight CSS.
+5. Tested on different browsers and device sizes.
+6. Header, navigation and footer.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- title
+- meta
+- style
+- body
+- header
+- h1
+- p
+- nav
+- a
+- div
+- h2
+- h3
+- footer
+
+CSS / Bootstrap Used:
+CSS: @media (max-width: 600px), max-width, border-radius, padding, margin
+
+Output:
+The webpage looks the same on different browsers and adjusts properly to different screen sizes while loading quickly.
+
+Conclusion:
+The practical helped in understanding cross-browser testing, responsive checks and basic performance optimization.

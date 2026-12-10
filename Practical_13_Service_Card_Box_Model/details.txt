@@ -1,0 +1,40 @@
+PRACTICAL 13: Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+Name: Dhriti Jain
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To design a service card layout using margins, padding, borders, backgrounds, width, height and box-sizing.
+
+Description:
+A Student Services page was developed with three cards: Web Development, Programming and Graphic Design. Each card is styled using the CSS box model properties, and box-sizing: border-box keeps the card size fixed even after adding padding and border.
+
+Features Included:
+1. Three service cards made with div elements.
+2. Fixed width and height for each card.
+3. Padding inside and margin around each card.
+4. Border and background color.
+5. box-sizing: border-box property.
+6. Cards placed side by side using display.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- title
+- style
+- body
+- h1
+- div
+- h2
+- p
+
+CSS / Bootstrap Used:
+CSS: width, height, margin, padding, border, background-color, box-sizing, display
+
+Output:
+The webpage displays neat, equal-sized service cards with proper spacing.
+
+Conclusion:
+The practical helped in understanding the CSS box model and the box-sizing property.

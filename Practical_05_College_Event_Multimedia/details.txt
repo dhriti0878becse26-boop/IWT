@@ -1,0 +1,47 @@
+PRACTICAL 5: Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+Name: Dhriti Jain
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To create a college event webpage using images, audio and video with HTML5 elements and attributes.
+
+Description:
+A College Fest 2026 webpage was developed using HTML5. It describes the event and its activities and includes event photos, an audio clip and a video using the img, audio and video elements.
+
+Features Included:
+1. Heading with event name and university.
+2. Navigation links to About, Photos and Media sections.
+3. List of event activities.
+4. Images added with the img tag using src, alt, width and height.
+5. Audio player added with the audio and source tags.
+6. Video player added with the video and source tags.
+7. Footer with copyright information.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- title
+- body
+- center
+- h1
+- font
+- h3
+- p
+- hr
+- a
+- h2
+- ul
+- li
+- img
+- audio
+- source
+- video
+
+Output:
+The webpage displays the event details along with images, and the audio and video play with browser controls.
+
+Conclusion:
+The practical helped in understanding how to add images, audio and video to a webpage using HTML5 elements and their attributes.

@@ -1,0 +1,44 @@
+PRACTICAL 15: A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+Name: Dhriti Jain
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To create a responsive news webpage using viewport units, relative units, breakpoints and media queries.
+
+Description:
+A news portal webpage 'The Daily News' was developed with National, Education and Sports news. The viewport meta tag, relative units and media queries make the page fit mobile phones, tablets and desktops.
+
+Features Included:
+1. Viewport meta tag.
+2. Header with the portal name.
+3. News sections in content boxes.
+4. Relative units such as % and em/rem with max-width.
+5. Viewport units.
+6. Media query breakpoint at 768px for tablets.
+7. Media query breakpoint at 480px for mobile phones.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- title
+- meta
+- style
+- body
+- header
+- h1
+- p
+- div
+- b
+- h2
+
+CSS / Bootstrap Used:
+CSS: @media (max-width: 768px), @media (max-width: 480px), relative units, viewport units, max-width
+
+Output:
+The webpage changes its layout and text size automatically according to the screen width.
+
+Conclusion:
+The practical helped in understanding responsive web design using media queries, breakpoints and relative units.

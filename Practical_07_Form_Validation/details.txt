@@ -1,0 +1,46 @@
+PRACTICAL 7: Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+Name: Dhriti Jain
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To enhance the student registration form using HTML5 validation attributes.
+
+Description:
+The student admission form was improved by adding HTML5 validation. Attributes such as required, pattern, min, max, minlength, maxlength and the email input type make sure the user enters correct data before the form is submitted.
+
+Features Included:
+1. required attribute so fields cannot be left empty.
+2. pattern attribute to check the format of input (such as phone number).
+3. minlength and maxlength to control text length.
+4. min and max to limit number/age values.
+5. Email type input that checks for a valid email address.
+6. Dropdown and text area for course details.
+7. Submit and reset buttons.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- title
+- body
+- center
+- h1
+- font
+- h2
+- hr
+- form
+- h3
+- input
+- br
+- select
+- option
+- textarea
+- p
+
+Output:
+The form shows browser warning messages when wrong or empty data is entered, and submits only when all data is valid.
+
+Conclusion:
+The practical helped in understanding HTML5 form validation and how it improves the quality of data entered by users.

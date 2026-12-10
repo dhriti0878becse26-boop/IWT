@@ -1,0 +1,52 @@
+PRACTICAL 3: Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+
+Name: Dhriti Jain
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To build a department webpage using semantic HTML5 elements.
+
+Description:
+A Computer Science department webpage was developed using semantic HTML5 elements. The page is divided into header, nav, main, section, article, aside and footer, so that each part of the page clearly shows what kind of content it holds.
+
+Features Included:
+1. Header with department name and university name.
+2. Navigation bar made with the nav element.
+3. Main area holding the page content.
+4. Section and article elements for department details and courses.
+5. Aside element for important information.
+6. List of subjects taught in the department.
+7. Footer with copyright information.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- <!-- comment -->
+- html
+- head
+- meta
+- title
+- body
+- header
+- center
+- h1
+- font
+- h3
+- p
+- hr
+- nav
+- a
+- main
+- section
+- h2
+- article
+- ul
+- li
+- aside
+- footer
+
+Output:
+The webpage displays the department information in a well-organised layout with clearly separated parts.
+
+Conclusion:
+The practical helped in understanding semantic HTML5 elements and how they give meaning and structure to a webpage.

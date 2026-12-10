@@ -1,0 +1,52 @@
+PRACTICAL 9: Create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages. Apply basic UI/UX principles to ensure that the interface is intuitive, consistent, and easy to navigate.
+
+Name: Dhriti Jain
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To create a college/student portal webpage with a clear navigation menu, content sections, buttons, forms and feedback messages using basic UI/UX principles.
+
+Description:
+A student portal webpage was developed with a simple and consistent layout. It has a navigation menu, a dashboard, a profile section and a feedback form. Buttons show feedback messages to the user using alert boxes.
+
+Features Included:
+1. Header with university name and welcome message.
+2. Navigation menu linking to Home, Profile and Feedback.
+3. Student Dashboard with student details and a View Dashboard button.
+4. My Profile section with course and semester.
+5. Feedback form with labels, inputs and text area.
+6. Alert message shown on button click and on form submit.
+7. Footer with Back to Top link.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- title
+- body
+- header
+- center
+- h1
+- h3
+- p
+- hr
+- nav
+- a
+- main
+- section
+- h2
+- b
+- button
+- form
+- label
+- br
+- input
+- textarea
+- footer
+
+Output:
+The portal is easy to use; clicking the button or submitting the form shows a feedback message to the user.
+
+Conclusion:
+The practical helped in understanding basic UI/UX principles such as clear navigation, consistent layout and giving feedback to users.

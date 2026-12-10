@@ -1,0 +1,45 @@
+PRACTICAL 18: Develop a Web Page Layout using Bootstrap Grid System and Utility Classes.
+
+Name: Dhriti Jain
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To develop a webpage layout using the Bootstrap grid system and utility classes.
+
+Description:
+A webpage was developed using Bootstrap 5 (linked through a CDN). The content is arranged using container, row and column classes, and utility classes are used for spacing, colors, shadows and text alignment.
+
+Features Included:
+1. Bootstrap CSS linked from CDN.
+2. container, row and col-md-4 grid classes.
+3. Gutter spacing using g-3.
+4. Spacing utilities (p-3, p-4, mt-3, mb-3).
+5. Color and background utilities (bg-primary, text-white).
+6. Shadow and rounded corner utilities.
+7. Student information and topic boxes (HTML, Bootstrap, Grid System).
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- title
+- meta
+- link
+- body
+- div
+- h2
+- p
+- h4
+- b
+- h5
+- small
+
+CSS / Bootstrap Used:
+Bootstrap: container, row, col-md-4, g-3, p-3, p-4, mt-3, mb-3, bg-primary, text-white, shadow-sm, rounded, text-center
+
+Output:
+The webpage displays content in three columns on large screens and stacks them on small screens.
+
+Conclusion:
+The practical helped in understanding the Bootstrap grid system and how utility classes save time in styling.

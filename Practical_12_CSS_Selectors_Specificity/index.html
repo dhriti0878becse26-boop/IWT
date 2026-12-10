@@ -1,0 +1,84 @@
+<!DOCTYPE html> <html> <head> <title>Student Profile</title>
+<style>
+    /* Element Selector */
+    body {
+        background-color: #fffbea;
+        font-family: Arial;
+    }
+
+    /* ID Selector */
+    #heading {
+        color: brown;
+        text-align: center;
+    }
+
+    /* Class Selector */
+    .profile {
+        background-color: white;
+        padding: 15px;
+        margin: 15px;
+    }
+
+    /* Attribute Selector */
+    input[type="text"] {
+        border: 2px solid orange;
+        padding: 8px;
+    }
+
+    /* Combined Selector */
+    .profile h2 {
+        color: orange;
+    }
+
+    /* Specificity */
+    p {
+        color: gray;
+    }
+
+    .highlight {
+        color: orange;
+    }
+
+    #special {
+        color: brown;
+    }
+
+    /* Inheritance */
+    .hobbies {
+        color: brown;
+        font-size: 18px;
+    }
+</style>
+</head>
+<body>
+<h1 id="heading">MY STUDENT PROFILE</h1>
+
+<div class="profile">
+    <h2>Dhriti Jain</h2>
+    <p>Roll No: 2610990878</p>
+    <p>Group: G11</p>
+    <p>Branch: CSE</p>
+    <p>College: Chitkara University</p>
+</div>
+
+<div class="profile">
+    <h2>My Hobbies</h2>
+    <div class="hobbies">
+        <p>Coding</p>
+        <p>Music</p>
+        <p>Dancing</p>
+    </div>
+</div>
+
+<div class="profile">
+    <h2>My Interests</h2>
+    <input type="text" value="Web Development">
+</div>
+
+<div class="profile">
+    <h2>CSS Specificity</h2>
+    <p>Normal paragraph</p>
+    <p class="highlight">Class selector</p>
+    <p class="highlight" id="special">ID selector</p>
+</div>
+</body> </html>

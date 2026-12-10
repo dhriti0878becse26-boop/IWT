@@ -1,0 +1,51 @@
+PRACTICAL 19: Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+Name: Dhriti Jain
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To build a student portal interface using Bootstrap navbar, responsive navigation, forms, buttons, cards and grid components.
+
+Description:
+A student portal interface was developed using Bootstrap 5. It has a responsive navbar that collapses into a toggle button on small screens, cards for academics, attendance and assignments, and a student login form.
+
+Features Included:
+1. Bootstrap CSS and JS bundle linked from CDN.
+2. Responsive navbar with toggler button and collapse.
+3. Cards with title, text and button.
+4. Grid layout using row and col-md-6.
+5. Login form with form-label and form-control classes.
+6. Primary styled buttons.
+7. Student details section.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- <!-- comment -->
+- html
+- head
+- title
+- meta
+- link
+- body
+- nav
+- div
+- h4
+- button
+- span
+- a
+- h3
+- p
+- h5
+- label
+- input
+- script
+
+CSS / Bootstrap Used:
+Bootstrap: navbar, navbar-toggler, collapse, nav-link, card, card-body, btn btn-primary, form-control, form-label, row, col-md-6
+
+Output:
+The portal looks clean and responsive; the navbar collapses into a menu button on small screens.
+
+Conclusion:
+The practical helped in understanding Bootstrap components such as navbar, cards, forms and buttons.

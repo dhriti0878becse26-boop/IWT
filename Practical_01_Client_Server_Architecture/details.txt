@@ -1,0 +1,44 @@
+PRACTICAL 1: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+Name: Dhriti Jain
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To understand client-server architecture and observe HTTP requests and responses using browser developer tools.
+
+Description:
+A webpage was developed using HTML to explain client-server architecture. It describes the role of the client, server and database, lists common HTTP methods and status codes, and gives the steps to view HTTP requests and responses in the Network tab of the browser's Developer Tools.
+
+Features Included:
+1. Main heading with student name, roll number and group.
+2. Navigation links that jump to each section using id attributes.
+3. Unordered list explaining client, server and database.
+4. List of HTTP methods (GET, POST, PUT, DELETE).
+5. List of HTTP status codes (200, 404, 500).
+6. Ordered list of steps to open Developer Tools and check the Network tab.
+7. Footer line with copyright information.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- title
+- body
+- center
+- h1
+- font
+- h3
+- p
+- hr
+- a
+- h2
+- ul
+- li
+- ol
+
+Output:
+The webpage displays the topic clearly, and on opening Developer Tools (F12) the Network tab shows the HTTP requests sent by the browser and the responses with their status codes.
+
+Conclusion:
+The practical helped in understanding how a browser (client) talks to a server using HTTP, and how Developer Tools can be used to see requests, responses and status codes.

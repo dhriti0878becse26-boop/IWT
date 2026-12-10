@@ -1,0 +1,47 @@
+PRACTICAL 4: Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+Name: Dhriti Jain
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To develop a course information webpage using lists, nested lists, tables, hyperlinks and navigation links.
+
+Description:
+A course information webpage was developed using HTML. Courses are shown using ordered and unordered lists (including nested lists), course details are shown in a table, and navigation links move the user to different parts of the page.
+
+Features Included:
+1. Navigation links that jump to sections using id attributes.
+2. Ordered list of available courses.
+3. Unordered and nested lists of subjects.
+4. Table with border and cellpadding showing course details.
+5. Useful external hyperlink.
+6. Contact Us section.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- title
+- body
+- center
+- h1
+- font
+- p
+- hr
+- a
+- h2
+- ol
+- li
+- ul
+- table
+- tr
+- th
+- td
+- h3
+
+Output:
+The webpage displays course information neatly using lists and a table, and all navigation links work correctly.
+
+Conclusion:
+The practical helped in understanding ordered, unordered and nested lists, HTML tables and the use of hyperlinks for navigation.

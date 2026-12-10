@@ -1,0 +1,48 @@
+PRACTICAL 2: Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+Name: Dhriti Jain
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To create a basic HTML5 personal profile webpage using document structure, headings, paragraphs, text formatting, comments and hyperlinks.
+
+Description:
+A personal profile webpage was developed using HTML5. It contains sections for About Me, Hobbies, Education, Goal and a Useful Link. Text formatting tags were used to highlight important words, and an HTML comment was added inside the code.
+
+Features Included:
+1. Proper HTML5 structure with DOCTYPE, lang attribute and UTF-8 meta charset.
+2. Main heading 'MY PERSONAL PROFILE' with a welcome subheading.
+3. About Me section with name, university, roll number and group.
+4. Hobbies, Education and Goal sections written in paragraphs.
+5. Text formatting using bold, strong, italic and underline.
+6. HTML comment inside the body.
+7. Hyperlink to the Chitkara University website.
+8. Horizontal lines to separate parts of the page.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- <!-- comment -->
+- html
+- head
+- meta
+- title
+- body
+- center
+- h1
+- font
+- h3
+- hr
+- h2
+- p
+- b
+- strong
+- i
+- u
+- a
+
+Output:
+The webpage successfully displays the personal profile of the student with headings, formatted text and a working link to the university website.
+
+Conclusion:
+The practical helped in understanding the basic structure of an HTML5 document and the use of headings, paragraphs, formatting tags, comments and hyperlinks.

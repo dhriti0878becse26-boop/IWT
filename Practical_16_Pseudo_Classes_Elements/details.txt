@@ -1,0 +1,45 @@
+PRACTICAL 16: Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo-elements ::before and ::after to insert decorative or functional content without modifying HTML.
+
+Name: Dhriti Jain
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To develop a webpage using pseudo-classes and the pseudo-elements ::before and ::after.
+
+Description:
+A College Notice Board webpage was developed. Pseudo-classes such as :hover change the style when the mouse moves over links and notices, and the ::before and ::after pseudo-elements add decorative content without changing the HTML.
+
+Features Included:
+1. Navigation links with :hover effect.
+2. Notice cards with a coloured left border.
+3. ::before used to add content before notices/headings.
+4. ::after used to add content after elements.
+5. content property to insert text or symbols.
+6. Footer with student details.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- title
+- style
+- body
+- header
+- h1
+- nav
+- a
+- div
+- p
+- b
+- h2
+- footer
+
+CSS / Bootstrap Used:
+CSS: :hover, ::before, ::after, content, border-left, text-decoration
+
+Output:
+The webpage shows hover effects and extra decorative content that does not exist in the HTML code.
+
+Conclusion:
+The practical helped in understanding pseudo-classes and pseudo-elements and how they add style and content using only CSS.

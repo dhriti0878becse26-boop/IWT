@@ -1,0 +1,44 @@
+PRACTICAL 14: Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+Name: Dhriti Jain
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To develop a responsive food menu using CSS Flexbox for alignment, spacing, direction, wrapping and sizing.
+
+Description:
+A Food Zone menu webpage was developed. Food items (Veg Sandwich, Cheese Pizza, Cheese Burger) are shown in cards that are arranged using Flexbox, so they line up neatly and wrap to the next line on smaller screens.
+
+Features Included:
+1. Menu container using display: flex.
+2. justify-content and align-items for alignment.
+3. gap for spacing between cards.
+4. flex-direction and flex-wrap for direction and wrapping.
+5. flex property for card sizing.
+6. Food cards with image, name and price.
+7. Rounded borders on cards.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- title
+- style
+- body
+- h1
+- p
+- b
+- h2
+- div
+- img
+- h3
+
+CSS / Bootstrap Used:
+CSS: display: flex, justify-content, align-items, flex-direction, flex-wrap, gap, flex, border-radius, width, height
+
+Output:
+The menu cards are arranged neatly in a row and move to the next line when the screen becomes smaller.
+
+Conclusion:
+The practical helped in understanding CSS Flexbox and its properties for building flexible layouts.

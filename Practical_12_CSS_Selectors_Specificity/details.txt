@@ -1,0 +1,41 @@
+PRACTICAL 12: Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.
+
+Name: Dhriti Jain
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To create a student profile webpage demonstrating element, class, ID, attribute and combined selectors along with specificity and inheritance.
+
+Description:
+A student profile webpage was developed and styled using different CSS selectors. A small specificity demo shows that an ID selector beats a class selector, and a class selector beats an element selector. Inheritance is shown where child elements take styles from their parent.
+
+Features Included:
+1. Profile box with student details.
+2. Element, class (.profile, .hobbies, .highlight) and ID selectors.
+3. Attribute selector on input elements.
+4. Combined/descendant selectors.
+5. Specificity demo: normal paragraph, class selector and ID selector.
+6. Inheritance of color and font from parent elements.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- title
+- style
+- body
+- h1
+- div
+- h2
+- p
+- input
+
+CSS / Bootstrap Used:
+CSS: element, class, ID, attribute and combined selectors, color, border, padding, margin, font-family, font-size
+
+Output:
+The webpage shows how the same element gets different styles depending on which selector has higher priority.
+
+Conclusion:
+The practical helped in understanding CSS selectors, specificity (which rule wins) and inheritance.

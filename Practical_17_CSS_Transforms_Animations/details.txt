@@ -1,0 +1,48 @@
+PRACTICAL 17: Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+
+Name: Dhriti Jain
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To develop a website using CSS transforms, transitions and keyframe animations on interface elements.
+
+Description:
+A College Activity Hub webpage was developed with activity cards for Music, Sports, Coding and Dance. Transforms (such as scale and move), transitions (smooth change) and a keyframe animation make the page interactive and lively.
+
+Features Included:
+1. Activity cards arranged in a grid.
+2. transform on hover to enlarge/move cards and buttons.
+3. transition for smooth hover effects.
+4. @keyframes animation named 'move'.
+5. ::after pseudo-element for decoration.
+6. Media queries at 800px and 480px.
+7. Header, navigation and footer.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- title
+- style
+- body
+- header
+- h1
+- p
+- nav
+- a
+- main
+- div
+- h3
+- h2
+- button
+- footer
+
+CSS / Bootstrap Used:
+CSS: transform, transition, @keyframes, animation, :hover, ::after, display: grid, @media queries
+
+Output:
+Cards and buttons move and grow smoothly on hover, and the animated element moves continuously.
+
+Conclusion:
+The practical helped in understanding CSS transforms, transitions and keyframe animations.

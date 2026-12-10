@@ -1,0 +1,47 @@
+PRACTICAL 22: Deploy a tested and optimized static website on GitHub Pages. Create and configure the repository, upload the required website files.
+
+Name: Dhriti Jain
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To deploy a tested and optimized static website on GitHub Pages.
+
+Description:
+A 'My Book Library' static website was created and deployed on GitHub Pages. A GitHub repository was created, the website files (index.html) were uploaded, and GitHub Pages was enabled from the repository settings to make the site live on the internet.
+
+Features Included:
+1. Responsive book library webpage.
+2. List of available books in styled boxes.
+3. Contact Us section.
+4. Media query at 600px.
+5. Repository created on GitHub and files uploaded.
+6. GitHub Pages enabled from Settings > Pages.
+7. Website available through a public github.io link.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- title
+- meta
+- style
+- body
+- header
+- h1
+- p
+- nav
+- a
+- div
+- h2
+- b
+- footer
+
+CSS / Bootstrap Used:
+CSS: @media (max-width: 600px), max-width, border-radius, padding, margin
+
+Output:
+The website is live on GitHub Pages and opens through its github.io link on any device.
+
+Conclusion:
+The practical helped in understanding how to host a static website for free using GitHub and GitHub Pages.

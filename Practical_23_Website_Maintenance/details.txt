@@ -1,0 +1,47 @@
+PRACTICAL 23: Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+
+Name: Dhriti Jain
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To maintain a deployed website by updating content, fixing broken links, validating HTML and CSS, and checking accessibility and responsiveness.
+
+Description:
+A 'My Daily Task Manager' website was maintained after deployment. Its content was updated, links were checked and corrected, the code was validated, and accessibility and responsive behaviour were checked on different screen sizes.
+
+Features Included:
+1. Updated task list content.
+2. Add New Task input with button.
+3. aria-label for accessibility.
+4. Working external link to W3Schools.
+5. Media query at 600px for small screens.
+6. Code checked using W3C validators.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- title
+- meta
+- style
+- body
+- h1
+- p
+- div
+- h2
+- ul
+- li
+- input
+- button
+- a
+- footer
+
+CSS / Bootstrap Used:
+CSS: @media (max-width: 600px), border, border-radius, max-width, padding
+
+Output:
+The updated website works correctly with no broken links and displays properly on all screen sizes.
+
+Conclusion:
+The practical helped in understanding that a website needs regular maintenance to stay correct, accessible and responsive.

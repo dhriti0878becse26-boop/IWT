@@ -1,0 +1,43 @@
+PRACTICAL 6: A college wants to collect student information through an online registration portal. Create an HTML5 form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+Name: Dhriti Jain
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To create a student registration form using different HTML5 form controls.
+
+Description:
+An online student registration form was developed for a college portal. It collects student information using text fields, password field, radio buttons, checkboxes, a dropdown list, a text area and buttons.
+
+Features Included:
+1. Text fields for name and other details with placeholders.
+2. Password field.
+3. Radio buttons for choosing one option.
+4. Checkboxes for choosing multiple options.
+5. Dropdown list made with select and option.
+6. Text area for the address/message.
+7. Submit and Clear (reset) buttons.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- title
+- body
+- center
+- h1
+- h2
+- hr
+- form
+- input
+- br
+- select
+- option
+- textarea
+
+Output:
+The form displays all input controls properly, and the user can enter, select and clear information.
+
+Conclusion:
+The practical helped in understanding HTML forms and the different input controls used to collect information from users.

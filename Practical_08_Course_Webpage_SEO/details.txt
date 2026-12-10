@@ -1,0 +1,51 @@
+PRACTICAL 8: Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+Name: Dhriti Jain
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To prepare an online college course webpage using meta tags, favicon, page title, semantic elements, headings and basic SEO practices.
+
+Description:
+An online course webpage for 'Digital Transformation and Product Management' was developed. Meta tags (description, keywords, author, viewport), a favicon and a clear page title were added to help search engines understand the page. Semantic elements and a proper heading order were also used.
+
+Features Included:
+1. Meaningful page title.
+2. Meta description, keywords, author and viewport tags.
+3. Favicon added using the link tag.
+4. Semantic header, nav, main, section, article and footer.
+5. Proper heading order (h1, h2, h3).
+6. Course details, modules and guidelines.
+7. Back to Top link.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- title
+- meta
+- link
+- body
+- header
+- center
+- h1
+- h2
+- p
+- hr
+- nav
+- a
+- main
+- section
+- b
+- article
+- h3
+- ul
+- li
+- footer
+
+Output:
+The webpage displays the course information with a favicon and title in the browser tab, and the page is ready for search engines.
+
+Conclusion:
+The practical helped in understanding meta tags, favicons and basic SEO practices that make a webpage easier to find on search engines.

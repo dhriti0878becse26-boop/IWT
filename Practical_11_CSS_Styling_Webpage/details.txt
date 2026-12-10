@@ -1,0 +1,47 @@
+PRACTICAL 11: Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+Name: Dhriti Jain
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To create a webpage and style it using CSS, demonstrating selectors, colors, units, typography and basic text styling.
+
+Description:
+A webpage was developed and styled using inline CSS (style attribute) and internal CSS (style tag). It shows element, ID, class and group selectors, along with colors, font families, font sizes in pixels and basic text styles.
+
+Features Included:
+1. Inline CSS on headings using the style attribute.
+2. Internal CSS written inside the style tag.
+3. Element selector (body, p).
+4. ID selector (#heading) and class selector (.details).
+5. Group selector (h2, h3).
+6. Colors, font-family, font-size, line-height and text-align.
+7. Bold, italic and underlined text examples.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- <!-- comment -->
+- html
+- head
+- title
+- style
+- body
+- h1
+- h2
+- p
+- b
+- hr
+- h3
+- i
+- u
+- br
+
+CSS / Bootstrap Used:
+CSS: inline style attribute, internal <style>, element/ID/class/group selectors, color, background-color, font-family, font-size, line-height, text-align, padding, margin
+
+Output:
+The webpage displays styled headings, coloured text and different fonts as defined in the CSS.
+
+Conclusion:
+The practical helped in understanding the ways of adding CSS to a webpage and the use of basic selectors and text styling properties.

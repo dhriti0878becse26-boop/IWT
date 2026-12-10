@@ -1,0 +1,47 @@
+PRACTICAL 20: A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors. Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code.
+
+Name: Dhriti Jain
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To identify and correct HTML and CSS errors using browser developer tools and validate the corrected code.
+
+Description:
+A college website containing alignment problems, broken links and HTML/CSS errors was checked using Browser Developer Tools. The errors were corrected and the final code was checked with the W3C HTML and CSS validators.
+
+Features Included:
+1. Corrected HTML structure with meta charset and viewport.
+2. Working navigation links to Home, About, Courses and Contact.
+3. Properly closed and nested tags.
+4. Corrected CSS properties and values.
+5. Proper alignment of content.
+6. Code checked with W3C validators.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- title
+- meta
+- style
+- body
+- header
+- h1
+- p
+- nav
+- a
+- section
+- h2
+- ul
+- li
+- footer
+
+CSS / Bootstrap Used:
+CSS: background-color, color, padding, margin, text-align, border-radius, text-decoration
+
+Output:
+The corrected webpage displays properly, all links work, and the validators show no major errors.
+
+Conclusion:
+The practical helped in understanding how to find and fix errors using Developer Tools and how to validate HTML and CSS code.

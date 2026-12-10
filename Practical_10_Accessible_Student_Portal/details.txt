@@ -1,0 +1,52 @@
+PRACTICAL 10: Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+Name: Dhriti Jain
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To improve the student webpage using semantic elements, labels, alternative text, accessible form controls, keyboard-friendly navigation and other accessibility features.
+
+Description:
+The student portal was improved to make it usable by more people, including people who use keyboards or screen readers. A 'Skip to Main Content' link, labels connected to inputs, aria-label attributes and visible focus outlines were added.
+
+Features Included:
+1. Skip to Main Content link for keyboard users.
+2. lang attribute and meta charset/viewport.
+3. Semantic header, nav, main, section and footer.
+4. Labels connected to form fields using the for attribute.
+5. aria-label attributes for better screen reader support.
+6. Visible focus outline using CSS for keyboard navigation.
+7. Feedback form with success message.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- meta
+- title
+- style
+- body
+- a
+- header
+- h1
+- h2
+- p
+- nav
+- main
+- section
+- form
+- label
+- br
+- input
+- textarea
+- footer
+
+CSS / Bootstrap Used:
+CSS: element selectors, :focus outline, padding, margin, background-color, color
+
+Output:
+The webpage works with keyboard navigation, form fields are clearly labelled, and focused elements are clearly highlighted.
+
+Conclusion:
+The practical helped in understanding web accessibility and how small changes make a website usable for everyone.

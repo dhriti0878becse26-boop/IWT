@@ -1,0 +1,50 @@
+PRACTICAL 24: Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+Name: Dhriti Jain
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization and deployment as a mini project.
+
+Description:
+A travel website 'Explore India' was developed as a mini project. It uses HTML5 for structure, CSS3 for custom styling and Bootstrap for the responsive grid and buttons. It shows popular places such as Agra, Goa and Jaipur, and was tested, optimized and deployed.
+
+Features Included:
+1. Bootstrap CSS linked from CDN.
+2. Home section with welcome message and Explore Now button.
+3. Popular Places section using container, row and col-md-4.
+4. Place cards for Agra, Goa and Jaipur with buttons.
+5. Custom CSS for background, borders and rounded corners.
+6. Contact Us section with email and phone.
+7. Footer with copyright.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- <!-- comment -->
+- html
+- head
+- title
+- meta
+- link
+- style
+- body
+- nav
+- h3
+- a
+- section
+- h1
+- p
+- div
+- h2
+- button
+- footer
+
+CSS / Bootstrap Used:
+Bootstrap: container, row, col-md-4, btn btn-warning, text-center, p-4, mt-4; CSS: background, border, border-radius
+
+Output:
+The travel website is fully responsive, looks good on all devices and works after deployment.
+
+Conclusion:
+The mini project helped in combining HTML5, CSS3 and Bootstrap with testing and deployment to build a complete website.
